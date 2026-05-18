@@ -19,7 +19,7 @@ yarn add @banulakwin/inertia-seo-engine
 ## Peer Dependencies
 
 - `react` ^18.0.0 || ^19.0.0
-- `@inertiajs/react` ^1.0.0 || ^2.0.0
+- `@inertiajs/react` ^2.0.0 || ^3.0.0
 
 ## Quick Start
 
